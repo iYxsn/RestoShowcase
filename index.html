@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Web Project</title>
+        <link rel="stylesheet" href="css/normalize.css">
+        <!-- Mon Fichier css Principale -->
+        <link rel="stylesheet" href="css/main.css">
+        <!-- FontAwesome pour faire appel à mes icones -->
+        <link rel="stylesheet" href="css/fontawesome-all.min.css">
+        <!-- GoogleFonts pour l'écriture -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap">
+        <script src="js/comportement.js" defer></script> 
+    </head>
+    <body>
+        <!-- Debut du Settings Box -->
+        <div class="settings-box">
+            <div class="toggle-settings">
+                <i class="fa fa-gear fa-spin"></i>
+            </div>
+            <div class="settings-container">
+                <div class="option-box">
+                    <h4>Couleurs</h4>
+                    <ul class="colors-list">
+                        <li class="active" data-color="#9f05f2"></li>
+                        <li data-color="rgb(255, 0, 119)"></li>
+                        <li data-color="rgb(0, 200, 255)"></li>
+                        <li data-color="rgb(255, 242, 0)"></li>
+                        <li data-color="rgb(0, 255, 217)"></li>
+                    </ul>
+                </div>
+                <div class="option-box">
+                    <h4>Random Arrière Plan</h4>
+                    <div class="random-backgrounds">
+                        <span class="yes active" data-background="yes">Yes</span>
+                        <span class="no" data-background="no">No</span>
+                    </div>
+                </div>
+                <div class="option-box">
+                    <h4>Afficher les Bullets</h4>
+                    <div class="bullets-option">
+                        <span class="yes active" data-display="show">Yes</span>
+                        <span class="no" data-display="hide">No</span>
+                    </div>
+                </div>
+                <button class="reset-options">Réinitialiser Les Options par Défaut</button>
+            </div>
+        </div>
+        <!-- Fin Settings Box -->
+        <!-- Début du Nav Bullets -->
+        <div class="nav-bullets">
+            <div class="bullet" data-section=".about-us">
+                <div class="tooltip">About</div>
+            </div>
+            <div class="bullet" data-section=".skills">
+                <div class="tooltip">Our Skills</div>
+            </div>
+            <div class="bullet" data-section=".gallery">
+                <div class="tooltip">Our Menu</div>
+            </div>
+            <div class="bullet" data-section=".timeline">
+                <div class="tooltip">TimeLine</div>
+            </div>
+            <div class="bullet" data-section=".features">
+                <div class="tooltip">Features</div>
+            </div>
+            <div class="bullet" data-section=".testimonials">
+                <div class="tooltip">Testimonials</div>
+            </div>
+        </div>
+        <!-- Fin du Nav Bullets -->
+        <!-- Début du Landing -->
+        <div class="landing-page">
+            <div class="overlay"></div>
+            <div class="container">
+                <div class="header-area">
+                    <div class="logo">Web Project</div>
+                    <div class="links-container">
+                        <ul class="links open">
+                            <li><a href="#" data-section=".about-us">About</a></li>
+                            <li><a href="#" data-section=".skills">Skills</a></li>
+                            <li><a href="#" data-section=".gallery">Menu</a></li>
+                            <li><a href="#" data-section=".timeline">Timeline</a></li>
+                            <li><a href="#" data-section=".features">Features</a></li>
+                            <li><a href="#" data-section=".testimonials">Testimonials</a></li>
+                        </ul>
+                        <button class="toggle-menu">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>       
+            <div class="introduction-text">
+                <h1>We are an <span>Amazing</span> Restaurant</h1>
+                <p>Notre Menu vous propose plusieurs choix en espérant que vous trouverez le plat que vous souhaitez.</p>
+            </div>
+        </div>
+        <!-- Fin du Landing -->
+        <!-- Début "About Us" -->
+        <div class="container">
+            <div class="about-us">
+                <div class="info-box">
+                    <h2>About The Project</h2>
+                    <p>Ce projet présente principalement du HTML, CSS, JavaScript et php :)</p>
+                    <img src="imgs/10.jfif" alt="">
+                </div>
+            </div>
+        </div>
+        <!-- Fin "About Us" -->
+        <!-- Début du "Our Skills" -->
+        <div class="skills">
+            <div class="container">
+                <h2>My Skills</h2>
+                <div class="skill-box">
+                    <div class="skill-name">Html.5</div>
+                    <div class="skill-progress">
+                        <span data-progress="75%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">CSS.3</div>
+                    <div class="skill-progress">
+                        <span data-progress="65%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">JavaScript</div>
+                    <div class="skill-progress">
+                        <span data-progress="45%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">Rx</div>
+                    <div class="skill-progress">
+                        <span data-progress="35%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">Python</div>
+                    <div class="skill-progress">
+                        <span data-progress="40%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">C</div>
+                    <div class="skill-progress">
+                        <span data-progress="30%"></span>
+                    </div>
+                </div>
+            </div>
+        </div>        
+        <!-- Fin du "Our Skills" -->
+        <!-- Début du "ourGallery" -->
+        
+        <div class="gallery">
+        <!-- Normalement c'etait "our gallery", mais j'ai changé d'idee de projet et j'ai laissé la class galery vu que j'ai finaliser mon css et js -->
+            <div class="container">
+                <h2>Our Menu</h2>
+                <div class="images-box">
+                    <img src="imgs/food1.jfif" alt="Napoletana Pizza">
+                    <img src="imgs/food2.jfif" alt="Fiorentina Steak">
+                    <img src="imgs/food3.jfif" alt="Couscous Marocain">
+                    <img src="imgs/food4.jfif" alt="Tajine">
+                    <img src="imgs/food10.jfif" alt="classic lasagna">
+                    <img src="imgs/food6.jfif" alt="Quiche Lorraine">
+                    <img src="imgs/food7.jfif" alt="Ramen">
+                    <img src="imgs/food8.jpg" alt="Ma Po Tofu">
+                    <img src="imgs/food9.jpg" alt="Bœuf bourguignon">
+                    <img src="imgs/food5.jfif" alt="Rfissa">
+                </div>
+            </div>
+        </div>
+        <!-- Fin du "ourGallery" -->
+        <!-- Début du TimeLine -->
+        <div class="timeline">
+            <div class="container">
+                <div class="timeline-content">
+                    <div class="year"></div>
+                    <div class="left">
+                        <div class="content">
+                            <h3>L'histoire du Restaurant</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Possimus, quaerat quo? Aliquam sint dolorem eum quibusdam repudiandae odit neque quo ad. Ut, suscipit? Magni exercitationem impedit quibusdam, id ratione itaque.</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <div class="right">
+                        <div class="content">
+                            <h3>Le patron et l'équipe du Restaurant</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam doloribus placeat voluptatem tempora accusantium maxime soluta rerum error sint suscipit dolorem, qui, expedita consequatur officiis hic corrupti, eum iste. Dicta!</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+
+                    <div class="year"></div>
+
+                    <div class="left">
+                        <div class="content">
+                            <h3>Votre confort nous tient à cœur</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam doloribus placeat voluptatem tempora accusantium maxime soluta rerum error sint suscipit dolorem, qui, expedita consequatur officiis hic corrupti, eum iste. Dicta!</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <!-- ********************************************************************** -->
+                    <div class="left">
+                        <div class="content">
+                            <h3>Votre Bonheur est notre responsabilité.</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam doloribus placeat voluptatem tempora accusantium maxime soluta rerum error sint suscipit dolorem, qui, expedita consequatur officiis hic corrupti, eum iste. Dicta!</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+            </div>
+        </div>
+        <!-- Fin du TimeLine -->
+        <!-- Debut des Features -->
+
+        <div class="features">
+            <h2>Our Features</h2>
+            <div class="container">
+                <div class="feat-box">
+                    <img src="imgs/icon1.png" alt="">
+                    <h4>Notre réputation</h4>
+                    <p>Grâce à notre travail, notre réputation s'améliore de plus en plus selon ce que pensent nos clients.</p>
+                </div>
+                <div class="feat-box">
+                    <img src="imgs/icon3.jfif" alt="">
+                    <h4>Des vues impressionnantes</h4>
+                    <p>L'emplacement de notre restaurant vous offre une vue magnifique pour voir la ville.</p>
+                </div>
+                <div class="feat-box">
+                    <img src="imgs/icon3.png" alt="">
+                    <h4>La bienveillance de l'équipe</h4>
+                    <p>Nous avons la meilleure équipe pour vous mettre à l'aise dans notre restaurant.</p>
+                </div>
+                <div class="feat-box">
+                    <img src="imgs/icon4.png" alt="">
+                    <h4>Development</h4>
+                    <p>Nous sommes une équipe de professionnels, travaillant sur nos compétences pour nous améliorer de plus en plus afin de satisfaire vos besoins.</p>
+                </div>
+                <div class="feat-box">
+                    <img src="imgs/icon5.png" alt="">
+                    <h4>Cadeaux et Souvenirs</h4>
+                    <p>Achetez des souvenirs de cette période de votre vie que vous avez passée dans notre incroyable restaurant et n'oubliez pas de prendre une photo.</p>
+                </div>
+                <div class="feat-box">
+                    <img src="imgs/icon6.jfif" alt="">
+                    <h4>Réseaux Sociaux</h4>
+                    <p>Suivez nos sur les réseaux sociaux ...</p>
+                </div>
+                <div class="clearfix"></div>
+            </div>
+        </div>
+        <!-- Fin des Features -->
+        <!-- Début du Testimonials -->
+        <div class="testimonials">
+            <div class="container">
+                <h2>Testimonials</h2>
+                <div class="ts-box">
+                    <p>Je suis très satisfait du service et j'ai beaucoup apprécié les différents types de viande qui m'ont été présentés.</p>
+                    <div class="person-info">
+                        <img src="imgs/luffy.jfif" alt="">
+                        <h4>Monkey D.Luffy</h4>
+                        <p>Pirate King</p>
+                    </div>
+                </div>
+                <div class="ts-box">
+                    <p>J'ai vraiment apprécié le ramen, mais j'ai découvert qu'il y avait de meilleurs plats du menu Marocain et Italien.</p>
+                    <div class="person-info">
+                        <img src="imgs/naruto.jfif" alt="">
+                        <h4>Uzumaki Naruto</h4>
+                        <p>Hokage</p>
+                    </div>
+                </div>
+                <div class="ts-box">
+                    <p>J'ai adoré la salade, la viande, tout sur le menu était très savoureux et a met fin à ma faim.</p>
+                    <div class="person-info">
+                        <img src="imgs/goku.jfif" alt="">
+                        <h4>Son Goku</h4>
+                        <p>Super Sayajin</p>
+                    </div>
+                </div>
+            </div>
+            <div class="clearfix"></div>
+        </div>
+        <!-- Fin du Testimonials -->
+        <!-- Debut du Contact Us -->
+        <div class="contact">
+            <div class="overlay"></div>
+            <div class="container">
+                <h2>Contact Us</h2>
+                <form action="">
+                <div class="left">
+                    <input type="text" placeholder="Your Name" name="username">
+                    <input type="text" placeholder="Your Phone" name="phone">
+                    <input type="email" placeholder="Your Email" name="email">
+                    <input type="text" placeholder="Subject" name="subject">
+                </div>
+                <div class="right">
+                    <textarea name="message" placeholder="Your Message"></textarea>
+                    <input type="submit" value="Send">
+                </div>    
+                </form>
+            </div>
+        </div>
+        <!-- Fin du Contact Us -->
+        <!-- Début Footer -->
+        <div class="footer">Created By yfadl, Université de Bordeaux</div>
+        <!-- Fin Footer --> 
+    </body>
+</html>
